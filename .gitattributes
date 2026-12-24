@@ -1,0 +1,3 @@
+# cmd needs CRLF batch files; sh needs LF scripts.
+*.bat text eol=crlf
+*.sh  text eol=lf
